@@ -1,0 +1,10 @@
+NAME        INSTALLED  FIXED IN  TYPE          VULNERABILITY        SEVERITY  EPSS           RISK   
+postgresql  42.2.5     42.2.25   java-archive  GHSA-v7wg-cpwc-24m4  High      3.9% (87th)    2.8    
+postgresql  42.2.5     42.2.13   java-archive  GHSA-88cc-g835-76rp  High      2.5% (84th)    1.9    
+postgresql  42.2.5     42.2.26   java-archive  GHSA-r38f-c4h4-hqq2  High      1.0% (75th)    0.7    
+jsoup       1.9.1      1.15.3    java-archive  GHSA-gp7f-rwcx-9369  Medium    0.8% (73rd)    0.5    
+jsoup       1.9.1      1.14.2    java-archive  GHSA-m72m-mhq2-9p6c  High      0.5% (65th)    0.4    
+postgresql  42.2.5     42.2.28   java-archive  GHSA-24rp-q3w6-vc56  Critical  0.3% (53rd)    0.3    
+postgresql  42.2.5     42.3.3    java-archive  GHSA-727h-hrw8-jg8q  Low       0.7% (71st)    0.2    
+postgresql  42.2.5     42.2.27   java-archive  GHSA-562r-vg33-8x8h  Medium    < 0.1% (10th)  < 0.1  
+postgresql  42.2.5     42.3.3    java-archive  GHSA-673j-qm5f-xpv8  Medium    N/A            N/A

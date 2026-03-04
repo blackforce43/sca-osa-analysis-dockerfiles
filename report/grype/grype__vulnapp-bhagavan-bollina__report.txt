@@ -1,0 +1,36 @@
+NAME                  INSTALLED  FIXED IN  TYPE  VULNERABILITY        SEVERITY  EPSS           RISK   
+ejs                   3.1.6      3.1.7     npm   GHSA-phwq-j96m-2c2q  Critical  93.5% (99th)   87.9   
+mongoose              6.2.6      6.13.6    npm   GHSA-vg7j-7cwx-8wgw  Critical  73.0% (98th)   65.7   
+mongoose              6.2.6      6.13.5    npm   GHSA-m7xq-9374-9rvx  High      52.9% (97th)   45.8   
+tough-cookie          4.0.0      4.1.3     npm   GHSA-72xf-g2v4-qvf3  Medium    6.9% (91st)    4.0    
+ip                    1.1.5                npm   GHSA-2p57-rm9w-gvfp  High      2.8% (85th)    2.2    
+minimist              1.2.5      1.2.6     npm   GHSA-xvch-5gv4-984h  Critical  1.1% (77th)    1.1    
+mongoose              6.2.6      6.4.6     npm   GHSA-f825-f98c-gj3g  High      1.3% (79th)    1.0    
+trim-newlines         1.0.0      3.0.1     npm   GHSA-7p7h-4mm5-852v  High      1.3% (78th)    0.9    
+tar-fs                2.1.1      2.1.2     npm   GHSA-pq67-2wwv-3xjx  High      0.8% (72nd)    0.6    
+ejs                   3.1.6      3.1.10    npm   GHSA-ghr5-ch3p-vcr6  Medium    1.3% (78th)    0.6    
+got                   9.6.0      11.8.5    npm   GHSA-pfrx-2q88-qq97  Medium    0.9% (74th)    0.4    
+ws                    7.5.7      7.5.10    npm   GHSA-3h5v-q93c-6h6q  High      0.5% (66th)    0.4    
+lodash.template       4.5.0                npm   GHSA-35jh-r3h4-6jhm  High      0.6% (67th)    0.4    
+body-parser           1.19.2     1.20.3    npm   GHSA-qwcr-r2fm-qrc7  High      0.5% (65th)    0.4    
+semver                7.3.5      7.5.2     npm   GHSA-c2qf-rxjj-qqgw  High      0.4% (61st)    0.3    
+mongoose              6.2.6      6.11.3    npm   GHSA-9m93-w8w6-76hh  Critical  0.3% (49th)    0.3    
+knex                  1.0.3      2.4.0     npm   GHSA-4jv9-3563-23j3  High      0.3% (48th)    0.2    
+braces                3.0.2      3.0.3     npm   GHSA-grv7-fg5c-xmjg  High      0.2% (45th)    0.2    
+css-what              1.0.0      2.1.3     npm   GHSA-p28h-cc7q-c4fg  High      0.2% (43rd)    0.2    
+http-cache-semantics  4.1.0      4.1.1     npm   GHSA-rc47-6667-2j5j  High      0.2% (41st)    0.1    
+path-to-regexp        0.1.7      0.1.10    npm   GHSA-9wv6-86v2-598j  High      0.2% (38th)    0.1    
+ip                    1.1.5      1.1.9     npm   GHSA-78xj-cgh5-2h22  Low       0.4% (59th)    0.1    
+tar                   6.1.11     6.2.1     npm   GHSA-f5x3-32g6-xq36  Medium    0.2% (42nd)    0.1    
+nth-check             1.0.2      2.0.1     npm   GHSA-rp65-9cf3-cjxr  High      0.1% (30th)    < 0.1  
+tar-fs                2.1.1      2.1.3     npm   GHSA-8cj5-5rvv-wf4v  High      0.1% (30th)    < 0.1  
+path-to-regexp        0.1.7      0.1.12    npm   GHSA-rhx6-c78j-4q9w  High      < 0.1% (21st)  < 0.1  
+send                  0.17.2     0.19.0    npm   GHSA-m6fv-jmcg-4jfg  Low       < 0.1% (19th)  < 0.1  
+express               4.17.3     4.19.2    npm   GHSA-rv95-896h-c2vc  Medium    < 0.1% (12th)  < 0.1  
+express               4.17.3     4.20.0    npm   GHSA-qw6h-vgh9-j6wx  Low       < 0.1% (18th)  < 0.1  
+serve-static          1.14.2     1.16.0    npm   GHSA-cm22-4g7w-348p  Low       < 0.1% (17th)  < 0.1  
+cookie                0.4.1      0.7.0     npm   GHSA-pxg6-pf52-xh8x  Low       < 0.1% (21st)  < 0.1  
+mongodb               4.3.1      4.17.0    npm   GHSA-vxvm-qww3-2fh7  Medium    < 0.1% (12th)  < 0.1  
+brace-expansion       1.1.11     1.1.12    npm   GHSA-v6h2-p8h4-qcjw  Low       < 0.1% (4th)   < 0.1  
+on-headers            1.0.2      1.1.0     npm   GHSA-76c9-3jph-rj3q  Low       < 0.1% (0th)   < 0.1  
+mongoose              6.2.6      6.4.6     npm   GHSA-h8hf-x3f4-xwgp  Critical  N/A            N/A
